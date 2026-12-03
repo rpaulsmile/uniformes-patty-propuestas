@@ -1,1 +1,0 @@
-import{c as e,o as t}from"./catalogo.vL41JqI5.js";function n(n,r,i,a=e(r,i),o=i){n.style.setProperty(`--prenda-color`,t(o)),n.dataset.color=i;let s=n.querySelector(`img`);s&&a?(s.src!==new URL(a,location.href).href&&(s.src=a),n.dataset.conFoto=`true`):n.dataset.conFoto=`false`}export{n as t};
